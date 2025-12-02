@@ -1,0 +1,5 @@
+Hello! Thank you for using this binary encoder/decoder!
+This program allows you to convert text to binary and binary to text.
+To use this program, simply run the script and follow the prompts to either encode or decode your message.
+To run the program, ensure you have Python installed on your machine. You can run the script using a terminal or command prompt by navigating to the directory where the script is located and executing 'python version1.py'.
+Enjoy!
